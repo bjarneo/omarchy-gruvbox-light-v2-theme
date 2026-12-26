@@ -2,9 +2,7 @@
 
 This light theme pairs the Gruvbox Light palette with four Pristine wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Timberline, Shortwave, Harvest, Machiya](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Timberline, Shortwave, Harvest, Machiya](screenshots/gallery.webp)
 
 ## Install
 
